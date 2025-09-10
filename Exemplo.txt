@@ -1,4 +1,8 @@
 1. Ferramentas de Trabalho
-Vscode
-Frameworks
-IDE 
+    Vscode
+    Frameworks
+    IDE
+2. Linguagens de Programação
+    Javascript
+    Python
+    Ruby
